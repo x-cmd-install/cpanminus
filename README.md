@@ -14,13 +14,13 @@ x install cpanminus
 
 ## Code insight
 
-Total: **40,671** lines of code across **217** files in the top 5 languages.
+Total: **40,686** lines of code across **217** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Perl | 36,489 | 14,659 | 7,407 | 193 |
+| Perl | 36,499 | 14,663 | 7,411 | 193 |
 | CHeader | 3,103 | 3,378 | 582 | 1 |
-| Json | 1,049 | 0 | 7 | 11 |
+| Json | 1,054 | 0 | 7 | 11 |
 | Ini | 30 | 1 | 6 | 5 |
 | Markdown | 0 | 260 | 143 | 7 |
 
@@ -46,18 +46,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 94 · **Open PRs**: 36 · **Closed issues**: 360 · **Open issues**: 111 · **Commits**: 1822
+- **Releases**: 0 · **Merged PRs**: 95 · **Open PRs**: 36 · **Closed issues**: 360 · **Open issues**: 111 · **Commits**: 1829
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-25 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-25 | 0 | 0 | 0 | 0 | 0 | 6 |
-| last180d | 2026-06-27 | 0 | 0 | 2 | 0 | 0 | 6 |
-| 360d | 2025-12-29 | 0 | 0 | 2 | 4 | 2 | 6 |
-| last720d | 2025-01-03 | 0 | 1 | 3 | 4 | 9 | 8 |
+| 30d | 2026-11-25 | 0 | 1 | 0 | 0 | 0 | 6 |
+| last60d | 2026-10-26 | 0 | 1 | 0 | 0 | 0 | 6 |
+| 90d | 2026-09-26 | 0 | 1 | 0 | 0 | 0 | 12 |
+| last180d | 2026-06-28 | 0 | 1 | 2 | 0 | 0 | 12 |
+| 360d | 2025-12-30 | 0 | 1 | 2 | 4 | 2 | 12 |
+| last720d | 2025-01-04 | 0 | 2 | 3 | 4 | 9 | 15 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for cpanminus lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T05:56:49Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T05:53:13Z._
