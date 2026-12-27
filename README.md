@@ -46,18 +46,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 95 · **Open PRs**: 36 · **Closed issues**: 360 · **Open issues**: 111 · **Commits**: 1829
+- **Releases**: 0 · **Merged PRs**: 95 · **Open PRs**: 35 · **Closed issues**: 360 · **Open issues**: 111 · **Commits**: 1829
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 0 | 1 | 0 | 0 | 0 | 6 |
-| last60d | 2026-10-27 | 0 | 1 | 0 | 0 | 0 | 6 |
-| 90d | 2026-09-27 | 0 | 1 | 0 | 0 | 0 | 12 |
-| last180d | 2026-06-29 | 0 | 1 | 2 | 0 | 0 | 12 |
-| 360d | 2025-12-31 | 0 | 1 | 2 | 4 | 2 | 12 |
-| last720d | 2025-01-05 | 0 | 2 | 3 | 4 | 9 | 15 |
+| 30d | 2026-11-27 | 0 | 1 | 0 | 0 | 0 | 6 |
+| last60d | 2026-10-28 | 0 | 1 | 0 | 0 | 0 | 6 |
+| 90d | 2026-09-28 | 0 | 1 | 0 | 0 | 0 | 12 |
+| last180d | 2026-06-30 | 0 | 1 | 2 | 0 | 0 | 12 |
+| 360d | 2026-01-01 | 0 | 1 | 2 | 4 | 2 | 12 |
+| last720d | 2025-01-06 | 0 | 2 | 3 | 4 | 9 | 15 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for cpanminus lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T05:47:32Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T05:38:11Z._
